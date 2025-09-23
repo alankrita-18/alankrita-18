@@ -7,8 +7,8 @@
   </head>
   <body>
    <h1> Hey there , I'm Alankrita ✋ </h1>
-    <img src = "https://in.pinterest.com/sg8572355/ghibli-image/"> [My photo] 
 
+<img src = "https://in.pinterest.com/gourswati69/ghibli-style-images/" [MY PICTURE]
 <p> Enrollment number - S25BCAU0195 <div> Age - 18 </div> <br> Blood Group - B+ </br> <br> Contact - 8957139092 </br> <br> University name - Bennett University <a href ="https://www.bennett.edu.in"> Bennett Information Website </a> </br> </p> <hr> 
 
 <h2> About Me </h2>
